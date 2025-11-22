@@ -1,0 +1,98 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(150, 30, 214);
+}
+
+.top-nav {
+    background-color: #333;
+    color: #fff;
+    display: flex; /*display flex puts everything horizontal*/
+    justify-content: space-between;
+    align-items: center;/*aligns on the cross axis rather then horizontally
+    like what justify-content: center; does*/
+    padding: 10px 20px;
+    position: relative;
+    z-index: 10;/*it is used for overlapping +=above -=below*/
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    
+}
+
+.nav-menu ul li {
+    margin-left: 20px;
+    position: relative;
+}
+
+.nav-menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px
+}
+
+
+
+.hero-section {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end; /*Position the card at the bottom */
+    justify-content: center;
+}
+
+.hero-text-card {
+    background-color: rgba(255, 255, 255, 0.15); /*Slightly darker transparent background*/
+    padding: 30px 80px; /*Adjusted padding */
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(35, 255, 68, 0.5); /*Deeper shadow for elevation*/
+    text-align: center;
+    margin-bottom: 40px; /*Space from bottom*/
+    max-width: 70%;
+}
+
+.hero-text-card ul li {
+    margin-bottom: 10px;
+}
+
+.hero-text-card h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #fff;
+    font-weight: 700; /*Bold title*/
+}
+
+.hero-text-card p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #fff;
+    font-weight: 500;/* Medium weight*/
+}
+
+.hero-text-card ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 30px;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: -30px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.7); /*Apply a darker tint over the video*/
+    
+
+}
